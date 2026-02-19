@@ -1,0 +1,8 @@
+python-telegram-bot==20.*
+flask==2.3.*
+requests
+pandas
+numpy
+ta
+pytz
+gunicorn
